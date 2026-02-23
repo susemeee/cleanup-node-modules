@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Test fixtures (generated during tests)
+test/fixtures/
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

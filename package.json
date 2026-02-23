@@ -1,0 +1,36 @@
+{
+  "name": "cleanup-node-modules",
+  "version": "1.0.0",
+  "description": "🧹 Find and delete node_modules directories to reclaim disk space",
+  "main": "index.js",
+  "bin": {
+    "cleanup-node-modules": "./index.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "cleanup": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/susemeee/cleanup-node-modules.git"
+  },
+  "keywords": [
+    "node_modules",
+    "cleanup",
+    "disk-space",
+    "cli",
+    "utility"
+  ],
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/susemeee/cleanup-node-modules/issues"
+  },
+  "homepage": "https://github.com/susemeee/cleanup-node-modules#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "cli-progress": "^3.12.0"
+  }
+}
